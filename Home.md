@@ -1,1 +1,1 @@
-Welcome to the Galactic-Expanse wiki!
+# Welcome to the Galactic Expanse wiki!
